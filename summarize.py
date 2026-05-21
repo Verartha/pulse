@@ -72,7 +72,7 @@ def build_prompt(news_data: dict[str, list[dict]], settings: dict) -> str:
 
     news_text = "\n".join(sections)
 
-    prompt = f"""You are the editor of **Pulse**, a daily crypto & tech analysis briefing.
+    prompt = f"""You are the editor of **Mimo-Pulse**, a daily crypto & tech analysis briefing.
 
 Summarize the following news into a concise, high-signal analysis.
 
@@ -80,7 +80,7 @@ Language: {lang_name}
 Tone: {tone}
 
 Format:
-- Header: `**Pulse** — {datetime.now(timezone.utc).strftime("%d %B %Y")}`
+- Header: `**Mimo-Pulse** — {datetime.now(timezone.utc).strftime("%d %B %Y")}`
 - Group by category (Crypto, Tech/AI)
 - For each category, pick the 3-5 most significant stories
 - Each story: 1-2 sentence analysis + source in backticks

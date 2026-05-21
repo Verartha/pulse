@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Pulse - Daily Crypto & Tech/AI Analysis Briefing
+Mimo-Pulse - Daily Crypto & Tech/AI Analysis Briefing
 Powered by Xiaomi MiMo
 
 Usage:
@@ -26,7 +26,7 @@ OUTPUT_DIR = Path(__file__).parent / "output"
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Pulse - Daily Analysis Briefing")
+    parser = argparse.ArgumentParser(description="Mimo-Pulse - Daily Analysis Briefing")
     parser.add_argument("--save", action="store_true", help="Save briefing to file")
     parser.add_argument("--json", action="store_true", help="Output raw news JSON only")
     parser.add_argument("--cron", action="store_true", help="Cron mode: output summary only")

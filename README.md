@@ -1,4 +1,4 @@
-# Pulse
+# Mimo-Pulse
 
 Daily crypto + tech/AI analysis briefing powered by Xiaomi MiMo.
 
