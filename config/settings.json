@@ -1,0 +1,12 @@
+{
+  "model": "mimo-v2-flash",
+  "fallback_model": "mimo-v2.5",
+  "max_items_per_category": 8,
+  "max_age_hours": 24,
+  "language": "id",
+  "tone": "concise, technical, no hype",
+  "delivery": {
+    "telegram": true,
+    "save_to_file": true
+  }
+}

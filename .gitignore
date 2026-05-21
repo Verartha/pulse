@@ -1,0 +1,6 @@
+.env
+output/*.md
+logs/
+__pycache__/
+*.pyc
+.DS_Store

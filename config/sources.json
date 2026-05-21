@@ -1,0 +1,14 @@
+{
+  "crypto": [
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"},
+    {"name": "Cointelegraph", "url": "https://cointelegraph.com/rss"},
+    {"name": "The Block", "url": "https://www.theblock.co/rss.xml"},
+    {"name": "Decrypt", "url": "https://decrypt.co/feed"}
+  ],
+  "tech": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/feed/"},
+    {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
+    {"name": "Hacker News", "url": "https://hnrss.org/frontpage"},
+    {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index"}
+  ]
+}
